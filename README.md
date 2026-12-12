@@ -1,13 +1,14 @@
-# CGT-215 FinalProject Beta Submission
+# CGT-215 FinalProject - Final Release Submission
 
 ## Description
-This is the beta version of my final project for CGT-215. 
-This is my recreation of Asteroids. 
-I wanted to give it a Star Trek astetic and add sound effects and music. 
-I plan to add more detailed textures for the asteroids, refine and add more sound effects and balence the audio.
-I also hope to make it so that there is a random chance for which corner the asteroids spawn in.
-My additional feature is that each time you earn 100 points, you earn a torpedo, and when launched, they will destroy all torpedoes on screen.
-My main problem currently is that I can't get the enterprise hitbox to rotate with the ship, which I hope to fix or find a work around for.
+This is the final submition for my final project for CGT-215. 
+This is a recreation of Asteroids with all origional features included, as well as adding a Star Trek astetic and adding new torpedo feature. 
+Full sound effects and music have been implemented with multiple sound effects for the some actions. 
+More detailed textures for the asteroids, as well as custom made textures for the enterprise and reliant, made in Krita.
+I have made it so that there is a random chance for which corner the asteroids spawn in.
+The UFO has been added in the form of the USS Reliant piolted by Khan. he will spawn every 20 seconds and asteroids will not spawn while he is active.
+My additional feature is that each time you earn 100 points, you earn a torpedo, and when launched, they will destroy all torpedoes on screen, and will destroy the UFO/Reliant in two hits.
+The only think I was unable to fix was the enterprise hitbox being unable to rotate with the ship. However the game is well balenced enough with invinsibility frames that it is hard to notice.
 
 ## Author
 Matthew Grabczynski
