@@ -3,6 +3,7 @@
 ## Description
 This is the final submition for my final project for CGT-215. 
 This is a recreation of Asteroids with all origional features included, as well as adding a Star Trek astetic and adding new torpedo feature. 
+I felt that the game was better balanced using a health system instead of lives.
 Full sound effects and music have been implemented with multiple sound effects for the some actions. 
 More detailed textures for the asteroids, as well as custom made textures for the enterprise and reliant, made in Krita.
 I have made it so that there is a random chance for which corner the asteroids spawn in.
